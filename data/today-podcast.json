@@ -1,17 +1,17 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "region": "GLOBAL",
-  "category": "科学",
-  "sourceName": "NASA News",
-  "sourceUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+  "category": "科技",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/tech/1048128/threads-vote-new-communities",
   "language": {
     "original": "en",
     "default": "zh"
   },
   "original": {
-    "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-    "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25.\n\nThe report says: NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+    "title": "Threads will let you suggest and vote for new communities",
+    "summary": "Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces […]",
+    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from The Verge: Threads will let you suggest and vote for new communities.\n\nThe report says: Threads will now allow you to suggest new communities on the platform. Once you've picked a topic, you can share your idea with other users, who will vote on making it a community. Threads first began testing communities last year as a way to connect people with similar interests. It started by creating dedicated spaces […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
     "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
   },
   "zh": {
@@ -28,61 +28,34 @@
   },
   "selection": {
     "totalCandidates": 20,
-    "todayCandidates": 9,
-    "recent48hCandidates": 10,
+    "todayCandidates": 2,
+    "recent48hCandidates": 20,
     "historyRecordedRefs": 8,
     "duplicateSkippedCandidates": 0,
     "selectedPool": "today",
-    "selectedPublished": "Sun, 29 Nov 2026 20:17:39 +0000",
-    "selectedPublishedAtUtc8": "2026-11-30T04:17:39+08:00",
-    "selectedBusinessDate": "2026-11-30",
+    "selectedPublished": "2026-12-01T11:10:38-05:00",
+    "selectedPublishedAtUtc8": "2026-12-02T00:10:38+08:00",
+    "selectedBusinessDate": "2026-12-02",
     "selectedIsHistoryDuplicate": false,
-    "selectedScore": 34,
-    "selectedReason": "来源可信度 +8；科技相关：space, nasa, technology；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+    "selectedScore": 31,
+    "selectedReason": "来源可信度 +7；科技相关：space；公共价值：community, communities；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
     "topCandidates": [
       {
-        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-        "sourceName": "NASA News",
-        "score": 34,
-        "reason": "来源可信度 +8；科技相关：space, nasa, technology；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Sun, 29 Nov 2026 20:17:39 +0000",
-        "businessDate": "2026-11-30",
-        "historyDuplicate": false
-      },
-      {
-        "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-        "sourceName": "NASA News",
-        "score": 21,
-        "reason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Mon, 30 Nov 2026 05:05:00 +0000",
-        "businessDate": "2026-11-30",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "title": "Threads will let you suggest and vote for new communities",
         "sourceName": "The Verge",
-        "score": 18,
-        "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-        "published": "2026-11-29T16:43:48-05:00",
-        "businessDate": "2026-11-30",
+        "score": 31,
+        "reason": "来源可信度 +7；科技相关：space；公共价值：community, communities；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "2026-12-01T11:10:38-05:00",
+        "businessDate": "2026-12-02",
         "historyDuplicate": false
       },
       {
-        "title": "RuneScape breached, dev says change your password ASAP",
+        "title": "Disney Plus finishes adding Hulu’s biggest features",
         "sourceName": "The Verge",
-        "score": 18,
-        "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-        "published": "2026-11-29T15:02:26-05:00",
-        "businessDate": "2026-11-30",
-        "historyDuplicate": false
-      },
-      {
-        "title": "A.I. Is His Wingman",
-        "sourceName": "NYTimes Technology RSS",
         "score": 10,
         "reason": "来源可信度 +7；信息量较完整 +3",
-        "published": "Mon, 30 Nov 2026 02:41:43 +0000",
-        "businessDate": "2026-11-30",
+        "published": "2026-12-01T11:11:59-05:00",
+        "businessDate": "2026-12-02",
         "historyDuplicate": false
       }
     ]
