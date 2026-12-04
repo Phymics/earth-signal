@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-04",
+    "region": "GLOBAL",
+    "category": "科技",
+    "sourceName": "The Verge",
+    "sourceUrl": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "language": {
+      "original": "en",
+      "default": "zh"
+    },
+    "original": {
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]",
+      "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from The Verge: Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks.\n\nThe report says: At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear from the get-go: Tesla said […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+      "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
+    },
+    "zh": {
+      "title": "太空与卫星技术释放新的地球观测信号",
+      "summary": "这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。",
+      "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：太空与卫星技术释放新的地球观测信号。这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
+      "aiInsight": "这条新闻真正指向的，是人类正在用更高维度的技术重新理解地球。当太空、气候和城市治理连在一起，科技就不只是远方的探索，也会变成每个人生活里的安全感。"
+    },
+    "audio": {
+      "zh": "audio/history/2026-12-04-zh.mp3",
+      "original": "audio/history/2026-12-04-original.mp3",
+      "duration": "01:00"
+    },
+    "selection": {
+      "totalCandidates": 20,
+      "todayCandidates": 14,
+      "recent48hCandidates": 20,
+      "historyRecordedRefs": 7,
+      "duplicateSkippedCandidates": 0,
+      "selectedPool": "today",
+      "selectedPublished": "2026-12-03T19:10:18-05:00",
+      "selectedPublishedAtUtc8": "2026-12-04T08:10:18+08:00",
+      "selectedBusinessDate": "2026-12-04",
+      "selectedIsHistoryDuplicate": false,
+      "selectedScore": 41,
+      "selectedReason": "来源可信度 +7；科技相关：ai, space, robot, robots；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+      "topCandidates": [
+        {
+          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+          "sourceName": "The Verge",
+          "score": 41,
+          "reason": "来源可信度 +7；科技相关：ai, space, robot, robots；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "2026-12-03T19:10:18-05:00",
+          "businessDate": "2026-12-04",
+          "historyDuplicate": false
+        },
+        {
+          "title": "9 big moments from Jensen Huang’s hearing",
+          "sourceName": "The Verge",
+          "score": 37,
+          "reason": "来源可信度 +7；科技相关：ai, chip, security；公共价值：health；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "2026-12-03T16:59:43-05:00",
+          "businessDate": "2026-12-04",
+          "historyDuplicate": false
+        },
+        {
+          "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+          "sourceName": "NASA News",
+          "score": 35,
+          "reason": "来源可信度 +8；科技相关：space, nasa；公共价值：environment；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "Thu, 03 Dec 2026 21:14:28 +0000",
+          "businessDate": "2026-12-04",
+          "historyDuplicate": false
+        },
+        {
+          "title": "I Am Artemis: Patricia Ortiz",
+          "sourceName": "NASA News",
+          "score": 33,
+          "reason": "来源可信度 +8；科技相关：space, nasa, data；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "Thu, 03 Dec 2026 17:00:00 +0000",
+          "businessDate": "2026-12-04",
+          "historyDuplicate": false
+        },
+        {
+          "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
+          "sourceName": "NASA News",
+          "score": 31,
+          "reason": "来源可信度 +8；科技相关：ai, nasa, technology；信息量较完整 +3",
+          "published": "Thu, 03 Dec 2026 18:00:00 +0000",
+          "businessDate": "2026-12-04",
+          "historyDuplicate": false
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-03",
     "region": "GLOBAL",
     "category": "科学",
@@ -163,95 +252,6 @@
           "reason": "来源可信度 +7；信息量较完整 +3",
           "published": "2026-12-01T11:11:59-05:00",
           "businessDate": "2026-12-02",
-          "historyDuplicate": false
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-11-30",
-    "region": "GLOBAL",
-    "category": "科学",
-    "sourceName": "NASA News",
-    "sourceUrl": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-    "language": {
-      "original": "en",
-      "default": "zh"
-    },
-    "original": {
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]",
-      "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25.\n\nThe report says: NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
-      "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
-    },
-    "zh": {
-      "title": "太空与卫星技术释放新的地球观测信号",
-      "summary": "这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。",
-      "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：太空与卫星技术释放新的地球观测信号。这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
-      "aiInsight": "这条新闻真正指向的，是人类正在用更高维度的技术重新理解地球。当太空、气候和城市治理连在一起，科技就不只是远方的探索，也会变成每个人生活里的安全感。"
-    },
-    "audio": {
-      "zh": "audio/history/2026-11-30-zh.mp3",
-      "original": "audio/history/2026-11-30-original.mp3",
-      "duration": "01:00"
-    },
-    "selection": {
-      "totalCandidates": 20,
-      "todayCandidates": 9,
-      "recent48hCandidates": 10,
-      "historyRecordedRefs": 8,
-      "duplicateSkippedCandidates": 0,
-      "selectedPool": "today",
-      "selectedPublished": "Sun, 29 Nov 2026 20:17:39 +0000",
-      "selectedPublishedAtUtc8": "2026-11-30T04:17:39+08:00",
-      "selectedBusinessDate": "2026-11-30",
-      "selectedIsHistoryDuplicate": false,
-      "selectedScore": 34,
-      "selectedReason": "来源可信度 +8；科技相关：space, nasa, technology；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-      "topCandidates": [
-        {
-          "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-          "sourceName": "NASA News",
-          "score": 34,
-          "reason": "来源可信度 +8；科技相关：space, nasa, technology；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-          "published": "Sun, 29 Nov 2026 20:17:39 +0000",
-          "businessDate": "2026-11-30",
-          "historyDuplicate": false
-        },
-        {
-          "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-          "sourceName": "NASA News",
-          "score": 21,
-          "reason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-          "published": "Mon, 30 Nov 2026 05:05:00 +0000",
-          "businessDate": "2026-11-30",
-          "historyDuplicate": false
-        },
-        {
-          "title": "Jensen Huang scheduled to testify before Congress this week",
-          "sourceName": "The Verge",
-          "score": 18,
-          "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-          "published": "2026-11-29T16:43:48-05:00",
-          "businessDate": "2026-11-30",
-          "historyDuplicate": false
-        },
-        {
-          "title": "RuneScape breached, dev says change your password ASAP",
-          "sourceName": "The Verge",
-          "score": 18,
-          "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-          "published": "2026-11-29T15:02:26-05:00",
-          "businessDate": "2026-11-30",
-          "historyDuplicate": false
-        },
-        {
-          "title": "A.I. Is His Wingman",
-          "sourceName": "NYTimes Technology RSS",
-          "score": 10,
-          "reason": "来源可信度 +7；信息量较完整 +3",
-          "published": "Mon, 30 Nov 2026 02:41:43 +0000",
-          "businessDate": "2026-11-30",
           "historyDuplicate": false
         }
       ]
