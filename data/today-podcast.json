@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "region": "GLOBAL",
-  "category": "科学",
-  "sourceName": "NASA News",
-  "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+  "category": "科技",
+  "sourceName": "The Verge",
+  "sourceUrl": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
   "language": {
     "original": "en",
     "default": "zh"
   },
   "original": {
-    "title": "APOD: 2026 December 7 – Deep Andromeda",
-    "summary": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]",
-    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: APOD: 2026 December 7 – Deep Andromeda.\n\nThe report says: APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Deep Andromeda Explanation: What […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+    "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+    "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]",
+    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from The Verge: Here are the first photos from NASA’s new Roman Space Telescope.\n\nThe report says: NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way, a \"billion-pixel image\" of the Carina Nebula Complex, and the \"first-ever high-resolution, panoramic view\" of the Fornax A […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
     "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
   },
   "zh": {
-    "title": "一条科技新闻显示新的社会变化",
-    "summary": "这条新闻关注科技行业的新变化，背后涉及创新速度、公共信任和社会规则如何重新调整。",
-    "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：一条科技新闻显示新的社会变化。这条新闻关注科技行业的新变化，背后涉及创新速度、公共信任和社会规则如何重新调整。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
-    "aiInsight": "这条新闻背后的长期趋势，是科技越来越少停留在屏幕里，越来越多进入社会结构本身。它提醒我们，未来不是突然到来的，而是通过这些看似零散的新闻一点点靠近。"
+    "title": "太空与卫星技术释放新的地球观测信号",
+    "summary": "这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。",
+    "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：太空与卫星技术释放新的地球观测信号。这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
+    "aiInsight": "这条新闻真正指向的，是人类正在用更高维度的技术重新理解地球。当太空、气候和城市治理连在一起，科技就不只是远方的探索，也会变成每个人生活里的安全感。"
   },
   "audio": {
     "zh": "audio/today-podcast-zh.mp3",
@@ -28,61 +28,61 @@
   },
   "selection": {
     "totalCandidates": 20,
-    "todayCandidates": 7,
-    "recent48hCandidates": 9,
-    "historyRecordedRefs": 7,
+    "todayCandidates": 15,
+    "recent48hCandidates": 18,
+    "historyRecordedRefs": 8,
     "duplicateSkippedCandidates": 0,
     "selectedPool": "today",
-    "selectedPublished": "Mon, 07 Dec 2026 05:05:00 +0000",
-    "selectedPublishedAtUtc8": "2026-12-07T13:05:00+08:00",
-    "selectedBusinessDate": "2026-12-07",
+    "selectedPublished": "2026-12-07T18:46:01-05:00",
+    "selectedPublishedAtUtc8": "2026-12-08T07:46:01+08:00",
+    "selectedBusinessDate": "2026-12-08",
     "selectedIsHistoryDuplicate": false,
-    "selectedScore": 21,
-    "selectedReason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+    "selectedScore": 38,
+    "selectedReason": "来源可信度 +7；科技相关：space, nasa, energy；公共价值：energy；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
     "topCandidates": [
       {
-        "title": "APOD: 2026 December 7 – Deep Andromeda",
+        "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+        "sourceName": "The Verge",
+        "score": 38,
+        "reason": "来源可信度 +7；科技相关：space, nasa, energy；公共价值：energy；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "2026-12-07T18:46:01-05:00",
+        "businessDate": "2026-12-08",
+        "historyDuplicate": false
+      },
+      {
+        "title": "NASA’s Roman Space Telescope First Images Revealed",
         "sourceName": "NASA News",
-        "score": 21,
-        "reason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Mon, 07 Dec 2026 05:05:00 +0000",
-        "businessDate": "2026-12-07",
+        "score": 37,
+        "reason": "来源可信度 +8；科技相关：ai, space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Mon, 07 Dec 2026 23:12:16 +0000",
+        "businessDate": "2026-12-08",
         "historyDuplicate": false
       },
       {
-        "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
-        "sourceName": "The Verge",
-        "score": 18,
-        "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-        "published": "2026-12-06T20:05:21-05:00",
-        "businessDate": "2026-12-07",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Apple could build an App Store for AI agents",
-        "sourceName": "The Verge",
-        "score": 18,
-        "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-        "published": "2026-12-06T14:11:59-05:00",
-        "businessDate": "2026-12-07",
-        "historyDuplicate": false
-      },
-      {
-        "title": "YouTube is demonetizing AI music",
-        "sourceName": "The Verge",
-        "score": 18,
-        "reason": "来源可信度 +7；科技相关：ai；信息量较完整 +3",
-        "published": "2026-12-06T11:21:15-05:00",
-        "businessDate": "2026-12-07",
-        "historyDuplicate": false
-      },
-      {
-        "title": "A Greener Anatahan",
+        "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
         "sourceName": "NASA News",
-        "score": 16,
-        "reason": "来源可信度 +8；科技相关：ai",
-        "published": "Mon, 07 Dec 2026 05:00:00 +0000",
-        "businessDate": "2026-12-07",
+        "score": 37,
+        "reason": "来源可信度 +8；科技相关：ai, space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Mon, 07 Dec 2026 20:36:13 +0000",
+        "businessDate": "2026-12-08",
+        "historyDuplicate": false
+      },
+      {
+        "title": "How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money",
+        "sourceName": "NYTimes Technology RSS",
+        "score": 32,
+        "reason": "来源可信度 +7；科技相关：ai, chip, chips, data；信息量较完整 +3",
+        "published": "Tue, 08 Dec 2026 00:29:11 +0000",
+        "businessDate": "2026-12-08",
+        "historyDuplicate": false
+      },
+      {
+        "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+        "sourceName": "NASA News",
+        "score": 29,
+        "reason": "来源可信度 +8；科技相关：space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Mon, 07 Dec 2026 20:37:09 +0000",
+        "businessDate": "2026-12-08",
         "historyDuplicate": false
       }
     ]
