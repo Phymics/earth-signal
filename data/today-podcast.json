@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "region": "GLOBAL",
   "category": "科学",
   "sourceName": "NASA News",
-  "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+  "sourceUrl": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
   "language": {
     "original": "en",
     "default": "zh"
   },
   "original": {
-    "title": "Hunting for Hidden Fires in the Amazon",
-    "summary": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
-    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: Hunting for Hidden Fires in the Amazon.\n\nThe report says: NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+    "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
+    "summary": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]",
+    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life.\n\nThe report says: In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
     "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
   },
   "zh": {
@@ -28,61 +28,61 @@
   },
   "selection": {
     "totalCandidates": 20,
-    "todayCandidates": 13,
+    "todayCandidates": 15,
     "recent48hCandidates": 20,
     "historyRecordedRefs": 8,
     "duplicateSkippedCandidates": 0,
     "selectedPool": "today",
-    "selectedPublished": "Wed, 09 Dec 2026 05:01:00 +0000",
-    "selectedPublishedAtUtc8": "2026-12-09T13:01:00+08:00",
-    "selectedBusinessDate": "2026-12-09",
+    "selectedPublished": "Wed, 09 Dec 2026 23:16:19 +0000",
+    "selectedPublishedAtUtc8": "2026-12-10T07:16:19+08:00",
+    "selectedBusinessDate": "2026-12-10",
     "selectedIsHistoryDuplicate": false,
-    "selectedScore": 33,
-    "selectedReason": "来源可信度 +8；科技相关：nasa, satellite, data；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+    "selectedScore": 41,
+    "selectedReason": "来源可信度 +8；科技相关：ai, nasa；公共价值：environment, community, water；信息量较完整 +3",
     "topCandidates": [
       {
-        "title": "Hunting for Hidden Fires in the Amazon",
+        "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
         "sourceName": "NASA News",
-        "score": 33,
-        "reason": "来源可信度 +8；科技相关：nasa, satellite, data；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Wed, 09 Dec 2026 05:01:00 +0000",
-        "businessDate": "2026-12-09",
+        "score": 41,
+        "reason": "来源可信度 +8；科技相关：ai, nasa；公共价值：environment, community, water；信息量较完整 +3",
+        "published": "Wed, 09 Dec 2026 23:16:19 +0000",
+        "businessDate": "2026-12-10",
         "historyDuplicate": false
       },
       {
-        "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+        "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
+        "sourceName": "NASA News",
+        "score": 37,
+        "reason": "来源可信度 +8；科技相关：ai, space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Wed, 09 Dec 2026 21:58:09 +0000",
+        "businessDate": "2026-12-10",
+        "historyDuplicate": false
+      },
+      {
+        "title": "A Wet Turnaround for the Four Corners",
+        "sourceName": "NASA News",
+        "score": 31,
+        "reason": "来源可信度 +8；科技相关：ai, satellite；公共价值：water；适合 Earth Signal 的长期议题 +4",
+        "published": "Thu, 10 Dec 2026 05:01:00 +0000",
+        "businessDate": "2026-12-10",
+        "historyDuplicate": false
+      },
+      {
+        "title": "NASA Upgrades Weather Models for Weeks, Months Ahead",
         "sourceName": "NASA News",
         "score": 29,
-        "reason": "来源可信度 +8；科技相关：ai；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Wed, 09 Dec 2026 05:05:00 +0000",
-        "businessDate": "2026-12-09",
+        "reason": "来源可信度 +8；科技相关：nasa, satellite；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Wed, 09 Dec 2026 20:41:16 +0000",
+        "businessDate": "2026-12-10",
         "historyDuplicate": false
       },
       {
-        "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-        "sourceName": "NASA News",
-        "score": 29,
-        "reason": "来源可信度 +8；科技相关：space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Tue, 08 Dec 2026 22:09:10 +0000",
-        "businessDate": "2026-12-09",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Apple’s robot HomeView may launch next year",
-        "sourceName": "The Verge",
+        "title": "The Download: An AI doomsday forecast and the end of gas stations",
+        "sourceName": "MIT Technology Review",
         "score": 24,
-        "reason": "来源可信度 +7；科技相关：ai, robot；信息量较完整 +3",
-        "published": "2026-12-08T16:25:51-05:00",
-        "businessDate": "2026-12-09",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
-        "sourceName": "The Verge",
-        "score": 23,
-        "reason": "来源可信度 +7；科技相关：ai；公共价值：global；信息量较完整 +3",
-        "published": "2026-12-08T17:37:20-05:00",
-        "businessDate": "2026-12-09",
+        "reason": "来源可信度 +8；科技相关：ai, technology；信息量较完整 +3",
+        "published": "Thu, 10 Dec 2026 13:10:00 +0000",
+        "businessDate": "2026-12-10",
         "historyDuplicate": false
       }
     ]
