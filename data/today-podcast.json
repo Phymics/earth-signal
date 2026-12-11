@@ -1,24 +1,24 @@
 {
   "date": "2026-12-11",
   "region": "GLOBAL",
-  "category": "科技",
-  "sourceName": "MIT Technology Review",
-  "sourceUrl": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+  "category": "科学",
+  "sourceName": "NASA News",
+  "sourceUrl": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/conservation-of-momentum/",
   "language": {
     "original": "en",
     "default": "zh"
   },
   "original": {
-    "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-    "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…",
-    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from MIT Technology Review: The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan.\n\nThe report says: This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people have babies. That’s the hope of…\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+    "title": "Conservation of Momentum",
+    "summary": "BEGINNER’S GUIDE TO AERONAUTICS Conservation of Momentum The conservation of momentum is a fundamental concept of physics along with the conservation of energy and the conservation of mass. Momentum is defined to be the mass of an object multiplied by its velocity. The conservation of momentum states that, within some problem domain, the amount of […]",
+    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: Conservation of Momentum.\n\nThe report says: BEGINNER’S GUIDE TO AERONAUTICS Conservation of Momentum The conservation of momentum is a fundamental concept of physics along with the conservation of energy and the conservation of mass. Momentum is defined to be the mass of an object multiplied by its velocity. The conservation of momentum states that, within some problem domain, the amount of […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
     "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
   },
   "zh": {
-    "title": "人工智能新闻释放新的社会信号",
-    "summary": "这条新闻关注人工智能的新动作，背后反映技术扩张、公共规则和日常生活之间的关系。",
-    "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：人工智能新闻释放新的社会信号。这条新闻关注人工智能的新动作，背后反映技术扩张、公共规则和日常生活之间的关系。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
-    "aiInsight": "人工智能的长期信号不只是模型更强，而是它正在进入社会运行的底层。普通人需要关注的，是技术如何参与决策，以及这些决策是否仍然能被理解和监督。"
+    "title": "能源科技变化正在影响城市与生活",
+    "summary": "这条新闻关注能源技术的新变化，背后关系到城市运行、成本压力和低碳转型。",
+    "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：能源科技变化正在影响城市与生活。这条新闻关注能源技术的新变化，背后关系到城市运行、成本压力和低碳转型。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
+    "aiInsight": "能源科技的变化往往不显眼，却会深刻影响城市成本、产业节奏和家庭生活。真正的信号，是低碳转型正在从口号变成基础设施的重新安排。"
   },
   "audio": {
     "zh": "audio/today-podcast-zh.mp3",
@@ -30,16 +30,34 @@
     "totalCandidates": 20,
     "todayCandidates": 17,
     "recent48hCandidates": 20,
-    "historyRecordedRefs": 7,
+    "historyRecordedRefs": 5,
     "duplicateSkippedCandidates": 0,
     "selectedPool": "today",
-    "selectedPublished": "Fri, 11 Dec 2026 13:10:00 +0000",
-    "selectedPublishedAtUtc8": "2026-12-11T21:10:00+08:00",
+    "selectedPublished": "Fri, 11 Dec 2026 15:33:39 +0000",
+    "selectedPublishedAtUtc8": "2026-12-11T23:33:39+08:00",
     "selectedBusinessDate": "2026-12-11",
     "selectedIsHistoryDuplicate": false,
-    "selectedScore": 32,
-    "selectedReason": "来源可信度 +8；科技相关：ai, artificial intelligence, technology；信息量较完整 +3",
+    "selectedScore": 37,
+    "selectedReason": "来源可信度 +8；科技相关：ai, energy；公共价值：city, energy；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
     "topCandidates": [
+      {
+        "title": "Conservation of Momentum",
+        "sourceName": "NASA News",
+        "score": 37,
+        "reason": "来源可信度 +8；科技相关：ai, energy；公共价值：city, energy；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Fri, 11 Dec 2026 15:33:39 +0000",
+        "businessDate": "2026-12-11",
+        "historyDuplicate": false
+      },
+      {
+        "title": "Conservation of Mass",
+        "sourceName": "NASA News",
+        "score": 33,
+        "reason": "来源可信度 +8；科技相关：ai, energy；公共价值：energy；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Fri, 11 Dec 2026 15:33:55 +0000",
+        "businessDate": "2026-12-11",
+        "historyDuplicate": false
+      },
       {
         "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
         "sourceName": "MIT Technology Review",
@@ -59,29 +77,11 @@
         "historyDuplicate": false
       },
       {
-        "title": "Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue",
-        "sourceName": "The Verge",
-        "score": 23,
-        "reason": "来源可信度 +7；科技相关：ai, chip；信息量较完整 +3",
-        "published": "2026-12-11T04:18:43-05:00",
-        "businessDate": "2026-12-11",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Rocket Aerodynamics",
-        "sourceName": "NASA News",
-        "score": 23,
-        "reason": "来源可信度 +8；科技相关：ai；公共价值：city；信息量较完整 +3",
-        "published": "Fri, 11 Dec 2026 14:57:05 +0000",
-        "businessDate": "2026-12-11",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+        "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
         "sourceName": "NYTimes Technology RSS",
-        "score": 19,
-        "reason": "来源可信度 +7；科技相关：chip, security；信息量较完整 +3",
-        "published": "Thu, 10 Dec 2026 23:03:46 +0000",
+        "score": 24,
+        "reason": "来源可信度 +7；科技相关：energy；公共价值：energy；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Fri, 11 Dec 2026 15:27:07 +0000",
         "businessDate": "2026-12-11",
         "historyDuplicate": false
       }
