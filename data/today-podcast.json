@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "region": "GLOBAL",
   "category": "科技",
   "sourceName": "The Verge",
-  "sourceUrl": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+  "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
   "language": {
     "original": "en",
     "default": "zh"
   },
   "original": {
-    "title": "The year AI got better, and the backlash got worse",
-    "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
-    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from The Verge: The year AI got better, and the backlash got worse.\n\nThe report says: Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+    "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from The Verge: OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry.\n\nThe report says: Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
     "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
   },
   "zh": {
@@ -29,33 +29,33 @@
   "selection": {
     "totalCandidates": 20,
     "todayCandidates": 2,
-    "recent48hCandidates": 16,
-    "historyRecordedRefs": 8,
+    "recent48hCandidates": 5,
+    "historyRecordedRefs": 9,
     "duplicateSkippedCandidates": 0,
     "selectedPool": "today",
-    "selectedPublished": "2026-12-19T19:06:08-05:00",
-    "selectedPublishedAtUtc8": "2026-12-20T08:06:08+08:00",
-    "selectedBusinessDate": "2026-12-20",
+    "selectedPublished": "2026-12-20T21:08:49-05:00",
+    "selectedPublishedAtUtc8": "2026-12-21T10:08:49+08:00",
+    "selectedBusinessDate": "2026-12-21",
     "selectedIsHistoryDuplicate": false,
-    "selectedScore": 19,
-    "selectedReason": "来源可信度 +7；科技相关：ai；公共价值：public；信息量较完整 +3；偏消费评测 -4",
+    "selectedScore": 22,
+    "selectedReason": "来源可信度 +7；科技相关：ai, security；信息量较完整 +3",
     "topCandidates": [
       {
-        "title": "The year AI got better, and the backlash got worse",
+        "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
         "sourceName": "The Verge",
-        "score": 19,
-        "reason": "来源可信度 +7；科技相关：ai；公共价值：public；信息量较完整 +3；偏消费评测 -4",
-        "published": "2026-12-19T19:06:08-05:00",
-        "businessDate": "2026-12-20",
+        "score": 22,
+        "reason": "来源可信度 +7；科技相关：ai, security；信息量较完整 +3",
+        "published": "2026-12-20T21:08:49-05:00",
+        "businessDate": "2026-12-21",
         "historyDuplicate": false
       },
       {
-        "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+        "title": "The Verge’s 2026 holiday gift guide",
         "sourceName": "The Verge",
-        "score": -5,
-        "reason": "来源可信度 +7；信息量较完整 +3；商业宣传倾向：deal, sale, discount",
-        "published": "2026-12-19T13:00:18-05:00",
-        "businessDate": "2026-12-20",
+        "score": 10,
+        "reason": "来源可信度 +7；信息量较完整 +3",
+        "published": "2026-12-20T13:00:23-05:00",
+        "businessDate": "2026-12-21",
         "historyDuplicate": false
       }
     ]
