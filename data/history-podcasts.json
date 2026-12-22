@@ -1,5 +1,94 @@
 [
   {
+    "date": "2026-12-22",
+    "region": "GLOBAL",
+    "category": "科学",
+    "sourceName": "NASA News",
+    "sourceUrl": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
+    "language": {
+      "original": "en",
+      "default": "zh"
+    },
+    "original": {
+      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+      "summary": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]",
+      "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers.\n\nThe report says: Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections. NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+      "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
+    },
+    "zh": {
+      "title": "太空与卫星技术释放新的地球观测信号",
+      "summary": "这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。",
+      "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：太空与卫星技术释放新的地球观测信号。这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
+      "aiInsight": "这条新闻真正指向的，是人类正在用更高维度的技术重新理解地球。当太空、气候和城市治理连在一起，科技就不只是远方的探索，也会变成每个人生活里的安全感。"
+    },
+    "audio": {
+      "zh": "audio/history/2026-12-22-zh.mp3",
+      "original": "audio/history/2026-12-22-original.mp3",
+      "duration": "01:00"
+    },
+    "selection": {
+      "totalCandidates": 20,
+      "todayCandidates": 15,
+      "recent48hCandidates": 18,
+      "historyRecordedRefs": 8,
+      "duplicateSkippedCandidates": 0,
+      "selectedPool": "today",
+      "selectedPublished": "Mon, 21 Dec 2026 21:27:20 +0000",
+      "selectedPublishedAtUtc8": "2026-12-22T05:27:20+08:00",
+      "selectedBusinessDate": "2026-12-22",
+      "selectedIsHistoryDuplicate": false,
+      "selectedScore": 37,
+      "selectedReason": "来源可信度 +8；科技相关：ai, space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+      "topCandidates": [
+        {
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "sourceName": "NASA News",
+          "score": 37,
+          "reason": "来源可信度 +8；科技相关：ai, space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "Mon, 21 Dec 2026 21:27:20 +0000",
+          "businessDate": "2026-12-22",
+          "historyDuplicate": false
+        },
+        {
+          "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+          "sourceName": "NASA News",
+          "score": 29,
+          "reason": "来源可信度 +8；科技相关：ai；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "Tue, 22 Dec 2026 05:05:00 +0000",
+          "businessDate": "2026-12-22",
+          "historyDuplicate": false
+        },
+        {
+          "title": "NASA Looks Ahead to Moon Base Mission Control",
+          "sourceName": "NASA News",
+          "score": 29,
+          "reason": "来源可信度 +8；科技相关：space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+          "published": "Mon, 21 Dec 2026 21:05:16 +0000",
+          "businessDate": "2026-12-22",
+          "historyDuplicate": false
+        },
+        {
+          "title": "Nvidia scandal propels Congress to crack down on chip exports",
+          "sourceName": "The Verge",
+          "score": 27,
+          "reason": "来源可信度 +7；科技相关：ai, chip, security；信息量较完整 +3",
+          "published": "2026-12-21T18:05:26-05:00",
+          "businessDate": "2026-12-22",
+          "historyDuplicate": false
+        },
+        {
+          "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+          "sourceName": "NYTimes Technology RSS",
+          "score": 23,
+          "reason": "来源可信度 +7；科技相关：ai, technology；信息量较完整 +3",
+          "published": "Mon, 21 Dec 2026 16:37:33 +0000",
+          "businessDate": "2026-12-22",
+          "historyDuplicate": false
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-12-21",
     "region": "GLOBAL",
     "category": "科技",
@@ -118,95 +207,6 @@
           "reason": "来源可信度 +7；信息量较完整 +3；商业宣传倾向：deal, sale, discount",
           "published": "2026-12-19T13:00:18-05:00",
           "businessDate": "2026-12-20",
-          "historyDuplicate": false
-        }
-      ]
-    }
-  },
-  {
-    "date": "2026-12-19",
-    "region": "GLOBAL",
-    "category": "科学",
-    "sourceName": "NASA News",
-    "sourceUrl": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-    "language": {
-      "original": "en",
-      "default": "zh"
-    },
-    "original": {
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "summary": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-      "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: Space Technology Early Stage Innovations Smallsat Technology Partnerships Released.\n\nThe report says: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
-      "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
-    },
-    "zh": {
-      "title": "太空与卫星技术释放新的地球观测信号",
-      "summary": "这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。",
-      "podcastScript": "今天的 Earth Signal 来自全球科技新闻现场。\n\n我们关注的是：太空与卫星技术释放新的地球观测信号。这条新闻关注太空与卫星技术的新进展，它可能帮助人类更好理解地球、气候、灾害或未来探索。\n\n如果把它放在更长的时间线上看，这不只是一次技术更新。它说明科技正在更深地进入城市、公共服务、环境风险和普通人的日常选择。\n\n值得听的地方在于：真正改变生活的，往往不是某个单点发明，而是它和社会系统连接起来之后，开始重新分配效率、风险和机会。\n\n今天的信号是：技术越靠近地球，越需要被听见的不只是速度，还有它会把我们带向怎样的生活。",
-      "aiInsight": "这条新闻真正指向的，是人类正在用更高维度的技术重新理解地球。当太空、气候和城市治理连在一起，科技就不只是远方的探索，也会变成每个人生活里的安全感。"
-    },
-    "audio": {
-      "zh": "audio/history/2026-12-19-zh.mp3",
-      "original": "audio/history/2026-12-19-original.mp3",
-      "duration": "01:00"
-    },
-    "selection": {
-      "totalCandidates": 20,
-      "todayCandidates": 10,
-      "recent48hCandidates": 20,
-      "historyRecordedRefs": 6,
-      "duplicateSkippedCandidates": 0,
-      "selectedPool": "today",
-      "selectedPublished": "Fri, 18 Dec 2026 23:22:21 +0000",
-      "selectedPublishedAtUtc8": "2026-12-19T07:22:21+08:00",
-      "selectedBusinessDate": "2026-12-19",
-      "selectedIsHistoryDuplicate": false,
-      "selectedScore": 34,
-      "selectedReason": "来源可信度 +8；科技相关：space, nasa, technology；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-      "topCandidates": [
-        {
-          "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-          "sourceName": "NASA News",
-          "score": 34,
-          "reason": "来源可信度 +8；科技相关：space, nasa, technology；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-          "published": "Fri, 18 Dec 2026 23:22:21 +0000",
-          "businessDate": "2026-12-19",
-          "historyDuplicate": false
-        },
-        {
-          "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-          "sourceName": "NASA News",
-          "score": 29,
-          "reason": "来源可信度 +8；科技相关：space, nasa；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-          "published": "Fri, 18 Dec 2026 20:21:49 +0000",
-          "businessDate": "2026-12-19",
-          "historyDuplicate": false
-        },
-        {
-          "title": "NASA Takes Quantum Communications to Skies",
-          "sourceName": "NASA News",
-          "score": 26,
-          "reason": "来源可信度 +8；科技相关：ai, nasa；信息量较完整 +3",
-          "published": "Fri, 18 Dec 2026 19:22:10 +0000",
-          "businessDate": "2026-12-19",
-          "historyDuplicate": false
-        },
-        {
-          "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-          "sourceName": "NASA News",
-          "score": 23,
-          "reason": "来源可信度 +8；科技相关：ai, data；信息量较完整 +3",
-          "published": "Sat, 19 Dec 2026 03:21:02 +0000",
-          "businessDate": "2026-12-19",
-          "historyDuplicate": false
-        },
-        {
-          "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-          "sourceName": "NASA News",
-          "score": 21,
-          "reason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-          "published": "Sat, 19 Dec 2026 05:05:00 +0000",
-          "businessDate": "2026-12-19",
           "historyDuplicate": false
         }
       ]
