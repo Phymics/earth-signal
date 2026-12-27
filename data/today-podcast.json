@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "region": "GLOBAL",
   "category": "科学",
   "sourceName": "NASA News",
-  "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+  "sourceUrl": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
   "language": {
     "original": "en",
     "default": "zh"
   },
   "original": {
-    "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-    "summary": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
-    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: APOD: 2026 December 26 – Starry Night by Jean-François Millet.\n\nThe report says: APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
+    "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+    "summary": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]",
+    "podcastScript": "Hello, this is Earth Signal.\n\nToday's story comes from NASA News: APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall.\n\nThe report says: APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over […]\n\nThe signal is the longer trend behind the headline: how technology keeps moving into public life, infrastructure, science and everyday decisions.",
     "aiInsight": "The important signal is not just the event, but the system it points to: technology is becoming part of how societies manage risk, opportunity and trust."
   },
   "zh": {
@@ -28,34 +28,25 @@
   },
   "selection": {
     "totalCandidates": 20,
-    "todayCandidates": 2,
-    "recent48hCandidates": 13,
+    "todayCandidates": 1,
+    "recent48hCandidates": 8,
     "historyRecordedRefs": 8,
     "duplicateSkippedCandidates": 0,
     "selectedPool": "today",
-    "selectedPublished": "Sat, 26 Dec 2026 05:05:00 +0000",
-    "selectedPublishedAtUtc8": "2026-12-26T13:05:00+08:00",
-    "selectedBusinessDate": "2026-12-26",
+    "selectedPublished": "Sun, 27 Dec 2026 05:05:00 +0000",
+    "selectedPublishedAtUtc8": "2026-12-27T13:05:00+08:00",
+    "selectedBusinessDate": "2026-12-27",
     "selectedIsHistoryDuplicate": false,
-    "selectedScore": 21,
-    "selectedReason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+    "selectedScore": 25,
+    "selectedReason": "来源可信度 +8；公共价值：education, water；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
     "topCandidates": [
       {
-        "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+        "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
         "sourceName": "NASA News",
-        "score": 21,
-        "reason": "来源可信度 +8；公共价值：education；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
-        "published": "Sat, 26 Dec 2026 05:05:00 +0000",
-        "businessDate": "2026-12-26",
-        "historyDuplicate": false
-      },
-      {
-        "title": "Jensen Huang and the dark side of the founder myth",
-        "sourceName": "The Verge",
-        "score": 10,
-        "reason": "来源可信度 +7；信息量较完整 +3",
-        "published": "2026-12-25T21:00:37-05:00",
-        "businessDate": "2026-12-26",
+        "score": 25,
+        "reason": "来源可信度 +8；公共价值：education, water；信息量较完整 +3；适合 Earth Signal 的长期议题 +4",
+        "published": "Sun, 27 Dec 2026 05:05:00 +0000",
+        "businessDate": "2026-12-27",
         "historyDuplicate": false
       }
     ]
